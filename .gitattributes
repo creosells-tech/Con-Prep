@@ -1,0 +1,7 @@
+* text=auto eol=lf
+
+*.pbxproj -diff
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.icns binary
