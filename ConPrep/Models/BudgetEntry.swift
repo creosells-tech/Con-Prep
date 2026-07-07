@@ -1,6 +1,6 @@
 import SwiftUI
 
-enum BudgetCategory: String, Codable, CaseIterable, Identifiable {
+enum BudgetCategory: String, Codable, CaseIterable, Identifiable, Hashable {
     case badge = "Badge"
     case travel = "Travel"
     case lodging = "Lodging"

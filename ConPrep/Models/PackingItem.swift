@@ -1,6 +1,6 @@
 import SwiftUI
 
-enum PackingCategory: String, Codable, CaseIterable, Identifiable {
+enum PackingCategory: String, Codable, CaseIterable, Identifiable, Hashable {
     case cosplay = "Cosplay"
     case electronics = "Electronics"
     case essentials = "Essentials"
