@@ -27,6 +27,10 @@
 		1F07E4731E742A0394D533FD /* AdBannerPlaceholderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D5C200C04B3D0DB17308C751 /* AdBannerPlaceholderView.swift */; };
 		12EDAA68BCD80702E4E50727 /* CategoryChartView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1E69665D32003FE509AE5D45 /* CategoryChartView.swift */; };
 		BF16F5724C3B087E54D6BE1A /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 47255C3DDF18053F686DE16C /* Assets.xcassets */; };
+		66423B9C16B431EF76BBD632 /* UpcomingCon.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9E5EED69FD15257685547860 /* UpcomingCon.swift */; };
+		BD447084C4C18DE054F52702 /* ConDiscoveryProviding.swift in Sources */ = {isa = PBXBuildFile; fileRef = B204D2710F5D2EB8E658A472 /* ConDiscoveryProviding.swift */; };
+		F0642E677360C20A755E404E /* ConDiscoveryStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = D9428F89B8C7DB03C9AD8FD2 /* ConDiscoveryStore.swift */; };
+		9539C1BBAEEC98362E66443A /* DiscoverConsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 38B811BE87DB0754C0DFA866 /* DiscoverConsView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -52,6 +56,10 @@
 		47255C3DDF18053F686DE16C /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		132963B9BDB65A90845E0D69 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
 		E14C6A00A106F54665F8C39A /* ConPrep.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ConPrep.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		9E5EED69FD15257685547860 /* UpcomingCon.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UpcomingCon.swift; sourceTree = "<group>"; };
+		B204D2710F5D2EB8E658A472 /* ConDiscoveryProviding.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConDiscoveryProviding.swift; sourceTree = "<group>"; };
+		D9428F89B8C7DB03C9AD8FD2 /* ConDiscoveryStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConDiscoveryStore.swift; sourceTree = "<group>"; };
+		38B811BE87DB0754C0DFA866 /* DiscoverConsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiscoverConsView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -102,6 +110,7 @@
 				14122EAD2C4D07CF73A4F636 /* ScheduleEvent.swift */,
 				543AA05ACDB0749E230A401B /* BudgetEntry.swift */,
 				75E3E0CC5188FA96F4557B1D /* PackingTemplate.swift */,
+				9E5EED69FD15257685547860 /* UpcomingCon.swift */,
 			);
 			path = Models;
 			sourceTree = "<group>";
@@ -110,6 +119,8 @@
 			isa = PBXGroup;
 			children = (
 				951CB438350CFABEB95FBE12 /* DataStore.swift */,
+				B204D2710F5D2EB8E658A472 /* ConDiscoveryProviding.swift */,
+				D9428F89B8C7DB03C9AD8FD2 /* ConDiscoveryStore.swift */,
 			);
 			path = Persistence;
 			sourceTree = "<group>";
@@ -119,6 +130,7 @@
 			children = (
 				B28C93C42F7166126642F0CC /* Conventions */,
 				E919CB59B7F0D3BD368095A5 /* ConventionDetail */,
+				5C2F74DF2CA35AA8076CDB88 /* Discover */,
 				B5C5876037C90008B23C3310 /* Settings */,
 				58513B1E6F8FCC4B684271B4 /* Shared */,
 			);
@@ -146,6 +158,14 @@
 				EAED50387D6D4EC582764130 /* AddEditBudgetEntryView.swift */,
 			);
 			path = ConventionDetail;
+			sourceTree = "<group>";
+		};
+		5C2F74DF2CA35AA8076CDB88 /* Discover */ = {
+			isa = PBXGroup;
+			children = (
+				38B811BE87DB0754C0DFA866 /* DiscoverConsView.swift */,
+			);
+			path = Discover;
 			sourceTree = "<group>";
 		};
 		B5C5876037C90008B23C3310 /* Settings */ = {
@@ -261,6 +281,10 @@
 				71167136E9AB475E8BFE554C /* SettingsView.swift in Sources */,
 				1F07E4731E742A0394D533FD /* AdBannerPlaceholderView.swift in Sources */,
 				12EDAA68BCD80702E4E50727 /* CategoryChartView.swift in Sources */,
+				66423B9C16B431EF76BBD632 /* UpcomingCon.swift in Sources */,
+				BD447084C4C18DE054F52702 /* ConDiscoveryProviding.swift in Sources */,
+				F0642E677360C20A755E404E /* ConDiscoveryStore.swift in Sources */,
+				9539C1BBAEEC98362E66443A /* DiscoverConsView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
